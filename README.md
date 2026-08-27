@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+<br><br> <br><br> Hello, I'm Orifhavhutali👋🏽<br><br>BSc Information Technology (Business Systems) Student | Technology & Data Enthusiast | Aspiring AgriTech Innovator<br><br>I am a **BSc Information Technology (Business Systems) student developing a strong foundation in information technology, business systems, data, and analytical problem-solving.<br><br>My academic interests lie at the intersection of **technology, business, data, and intelligent systems**, with a focus on understanding how technology can be designed and applied to address complex real-world challenges.<br><br>Academic Interests<br><br>💻 Information Technology & Business Systems<br> 🏢 Systems Analysis & Design<br> 📊 Data Analytics & Business Intelligence<br> 🗄️ Database Management<br> 🔍 Technology & digital analysis<br>💡 Business Process Modelling<br> 🤖 Artificial Intelligence<br> 💻 Software Development<br> 🌐 Information Systems<br><br><br>🧠 Academic Development<br>Through my studies and projects, I am continuously developing my capabilities in systems thinking, analytical reasoning, problem-solving, programming, data management, and business-oriented technology solutions.<br>I am particularly interested in understanding not only how technology is developed, but also how technology can create measurable value within organisations and industries.<br><br>AgriTech Ambition 🌱<br>Beyond my academic development, I have a long-term interest in AgriTech and technology driven agriculture.<br>I aspire to explore how Artificial Intelligence, data analytics, satellite technology, and information systems can contribute to more intelligent, efficient, and sustainable agricultural practices, particularly within the African context.<br><br>Career Direction<br>I am working toward developing a career that combines:<br>Information Technology × Business Systems × Data × AI × Innovation<br><br>My goal is to continuously expand my technical and analytical capabilities <br>while gaining the knowledge and experience necessary to contribute to meaningful technology solutions.<br>Building knowledge today to develop intelligent solutions for tomorrow.<br><br><br> <br><br>
 
-<!--
-**orifha003/orifha003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:orifha03mulovhedzi@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Ant](https://img.shields.io/badge/Apache%20Ant-A81C7D?style=for-the-badge&logo=Apache%20Ant&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=orifha003&theme=onedark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=orifha003&theme=onedark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=orifha003&theme=onedark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=orifha003&icon=0&color=1)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
