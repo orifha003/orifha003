@@ -1,19 +1,114 @@
-# Hello, I'm Orifha
-# 💫 About Me:
-<br><br>BSc Information Technology (Business Systems) Student | AgriTech Innovator | Cloud Computing Enthusiast | Cybersecurity Enthusiast | Data & AI Enthusiast<br>I am a BSc Information Technology student specialising in Business Systems, with a growing interest in the intersection of technology, business, data, and intelligent systems. I am focused on developing strong technical, analytical, and problem-solving skills while exploring how technology can be applied to create meaningful solutions to real-world challenges.<br><br> 🎓 Academic Focus<br>My academic interests include:<br><br> Information Technology and Business Systems<br> Systems Analysis and Design<br> Software Development<br> Database Management<br> Data Analytics and Business Intelligence<br> Artificial Intelligence and Intelligent Systems<br> Business Process Analysis<br> Digital Innovation and Technology Strategy<br>Through my studies, I am developing an understanding of both the technical and business aspects of information systems, including how systems are analysed, designed, developed, and used to support organisational decision-making.<br><br>💻 Technical Development<br>I am continuously strengthening my knowledge and practical skills through academic and personal projects. My work includes exploring areas such as:<br> Web Development<br> Java Programming<br> Python Programming<br> Database Concepts<br> Systems Analysis and Design<br> Problem-Solving and Logical Thinking<br> Data Analysis and Visualisation<br><br>🚀 Career Direction<br>My long-term career interests are centred around the combination of:<br>Technology × Business Systems × Data × Artificial Intelligence<br>I aspire to develop into a technology professional capable of understanding complex problems from both a technical and business perspective, and contributing to the development of intelligent, data-driven solutions.<br>I am also interested in expanding my knowledge in areas such as loud computing, database technologies, cybersecurity, data analytics, and artificial intelligence as I progress through my academic journey.<br><br>🛠️ Projects<br><br>I enjoy applying my learning through practical projects. Some of the areas I have worked on or am currently developing include:<br><br> 🌐 Business and company websites<br> 🔐 Python Password Generator<br> 💬 Java Chat Application<br> 🏦 Banking System Project<br> 🌱 AgriTech Concept.<br>Each project represents an opportunity for me to strengthen my practical understanding of software development, systems thinking, problem-solving, and technology.<br><br> 🎯 Current Goal<br>To successfully complete my BSc in Information Technology (Business Systems) while building a strong portfolio of practical projects and continuously developing relevant technical and professional skills.<br>My focus is on building a solid foundation today while preparing for future opportunities in Business Systems, Data, Artificial Intelligence, and Technology Innovation.<br>Building the knowledge, skills, and systems needed to contribute to the future of technology and innovation.<br>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Mulovhedzi orifha</h1>
+<h3 align="center">Bsc Information Technology (Business systems) | Data & Analytics Enthusiast | Cloud Computing | Cybersecurity Enthusiast | AgriTech innovator</h3>
+
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=orifha003">
+    <img src="https://komarev.com/ghpvc/?username=orifha003&label=Profile%20views&color=00FFFF&style=flat-square" alt="orifha003's profile views" />
+  </a>
+</p>
+
+## 📌 About Me
+- I am a BSc Information Technology student specialising in Business Systems, with a growing interest in the intersection of technology, business, data, and intelligent systems. I am focused on developing strong technical, analytical, and problem-solving skills while exploring how technology can be applied to create meaningful solutions to real-world challenges. My current goal is to successfully complete my BSc in Information Technology (Business Systems) while building a strong portfolio of practical projects and continuously developing relevant technical and professional skills. My focus is on building a solid foundation today while preparing for future opportunities in Business Systems, Data, Artificial Intelligence, and Technology Innovation. Building the knowledge, skills, and systems needed to contribute to the future of technology and innovation.
 
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:orifha03mulovhedzi@gmail.com) 
+## 🧠 My Focus Areas
+- Information Technology and Business Systems
+- Cloud computing
+- Cybersecurity
+- Systems Analysis and Design
+- Software Development
+- Database Management
+- Data Analytics and Business Intelligence
+- Artificial Intelligence and Intelligent Systems
+- Business Process Analysis
+- Digital Innovation and Technology Strategy
+- Web Development
+- Java Programming
+- Python Programming
+- Database Concepts
+- Systems Analysis and Design
+- Problem-Solving and Logical Thinking
+- Data Analysis and Visualisation
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Jasmine](https://img.shields.io/badge/jasmine-%238A4182.svg?style=for-the-badge&logo=jasmine&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Ant](https://img.shields.io/badge/Apache%20Ant-A81C7D?style=for-the-badge&logo=Apache%20Ant&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jasmine](https://img.shields.io/badge/-Jasmine-%238A4182?style=for-the-badge&logo=Jasmine&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=orifha003&theme=rose&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=orifha003&theme=rose&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=orifha003&theme=rose&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=orifha003&icon=0&color=1)](https://visitcount.itsvg.in)
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/orifha003">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=orifha003&cache_seconds=7200&layout=compact&theme=tokyonight&border_radius=10" alt="orifha003's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=orifha003&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="orifha003's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=orifha003&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Mulovhedzi orifha's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=orifha003&theme=tokyonight&radius=10" alt="orifha003's Activity Graph" />
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+## 🛠️ Languages & Tools
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" />
+
+</p>
+
+<h3 align="center">Frontend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />
+
+</p>
+
+<h3 align="center">Backend</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21.svg" alt="Flask" width="40" />
+
+</p>
+
+<h3 align="center">Database</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />
+
+</p>
+
+<h3 align="center">DevOps & Cloud</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="40" />
+
+</p>
+
+<h3 align="center">Tools</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />
+
+</p>
+
+<p align="center">
+  <a href="https://github.com/orifha003">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=orifha003&langs_count=8&layout=compact&theme=tokyonight&border_radius=10" alt="Top Languages" />
+  </a>
+</p>
+
+## 🔗 Connect with Me
+<p align="center">
+  <a href="mailto:orifha03mulovhedzi@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Mulovhedzi orifha's Email"/></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+</p>
+
+<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+
